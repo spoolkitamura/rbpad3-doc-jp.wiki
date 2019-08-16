@@ -16,7 +16,8 @@
 
 (3) 読込むファイルを選ぶためのダイアログが開くので、  
 &nbsp; &nbsp; &nbsp; その中から任意のファイルを選択して [OK]ボタンを押してください。  
-&nbsp; &nbsp; &nbsp; &nbsp; (図は、デスクトップの中の「src」というフォルダから「sample1.rb」というファイルを選択した例です)  
+&nbsp; &nbsp; &nbsp; &nbsp; (図は、デスクトップの中の「src」というフォルダから  
+&nbsp; &nbsp; &nbsp; &nbsp; 「sample1.rb」というファイルを選択した例です)  
 
 ![](images/2_3_3.png)
 
