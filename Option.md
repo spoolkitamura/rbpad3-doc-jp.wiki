@@ -44,11 +44,17 @@ ifや doなどの「end」で終わる構文ブロックの範囲を明確にす
 ![](images/4_1_4.png)
 
 &nbsp; 
-&nbsp; 
-&nbsp; 
-&nbsp; 
-&nbsp; 
-&nbsp; 
+
+いまのところ、日本語で出力することができるのは  
+下記のカテゴリのを中心とした一部のエラーのみとなっています。  
+
+- syntax error
+- NameError
+- NoMethodError
+- LoadError
+- ArgumentError
+- TypeError
+- その他(文字列、ファイルI/Oなど)
 
 &nbsp; &nbsp;
 
