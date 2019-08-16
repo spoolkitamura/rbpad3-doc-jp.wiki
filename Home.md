@@ -1,5 +1,5 @@
 
-### rbpadは Ruby/GTK3による Ruby用のプログラムエディタです  
+### rbpadは Ruby/GTK3による Ruby用のプログラミングエディタです  
 
 &nbsp;
 
