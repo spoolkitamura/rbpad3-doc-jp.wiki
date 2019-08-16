@@ -54,7 +54,7 @@ ifや doなどの「end」で終わる構文ブロックの範囲を明確にす
 - LoadError
 - ArgumentError
 - TypeError
-- その他(文字列、ファイルI/Oなど)
+- その他(文字列、ファイルI/O関連など)
 
 &nbsp; &nbsp;
 
