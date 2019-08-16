@@ -43,5 +43,12 @@ ifや doなどの「end」で終わる構文ブロックの範囲を明確にす
 
 ![](images/4_1_4.png)
 
+&nbsp; 
+&nbsp; 
+&nbsp; 
+&nbsp; 
+&nbsp; 
+&nbsp; 
+
 &nbsp; &nbsp;
 
