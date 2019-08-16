@@ -26,10 +26,12 @@
 ### 補足事項
 
 - テンプレートの種類および内容をカスタマイズすることはできません。<br>(関連情報として [こちら](FAQ#rbpad%E3%81%AE%E4%BB%95%E6%A7%98%E3%81%AA%E3%81%A9) もご参照ください)  
+
 - テンプレート機能は雛型となるプログラムファイルを読込むだけですので、<br>実際に Gosu, DXRuby, Nyleのプログラムとして実行させるには、<br>別途それぞれのライブラリのインストールが必要です。<br>(詳細については、各ライブラリに関するドキュメントをご参照ください)  
+
 - 各ライブラリのテンプレートの内容は、下記のように記述されています。
 
-###### [Gosu]
+##### [Gosu]
 
 ~~~ruby
 require 'gosu'
@@ -52,7 +54,7 @@ screen = Screen.new
 screen.show
 ~~~
 
-###### [DXRuby]
+##### [DXRuby]
 
 ~~~ruby
 require 'dxruby'
@@ -69,7 +71,7 @@ Window.loop do
 end
 ~~~
 
-######[DXRuby (クラス)]
+##### [DXRuby (クラス)]
 
 ~~~ruby
 require 'dxruby'
@@ -95,7 +97,7 @@ screen = Screen.new
 screen.draw
 ~~~
 
-[Nyle]
+##### [Nyle]
 
 ~~~ruby
 require 'nyle'
@@ -115,7 +117,7 @@ end
 screen.start
 ~~~
 
-[Nyle (クラス)]
+##### [Nyle (クラス)]
 
 ~~~ruby
 require 'nyle'
