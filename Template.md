@@ -3,12 +3,13 @@
 ## Gosu / DXRuby / Nyle
 
 定型の構造を持つようなプログラムを効率的に書くことができるように  
-いくつかのゲーム(グラフィック)ライブラリについて  
-テンプレート(雛型)が用意されています。  
+以下のいくつかのゲーム(グラフィック)ライブラリについてテンプレートが用意されています。  
 
 - Gosu (ゲームライブラリ)
 - DXRuby (ゲームライブラリ)
 - Nyle (グラフィックライブラリ)
+
+&nbsp; 
 
 [テンプレート]メニューの中にある各項目を選ぶことによって、  
 該当するテンプレートの内容がプログラム編集エリアに入力されます。  
@@ -18,21 +19,19 @@
 
 ![](images/5_1_1.png)
 
-&nbsp; 
-
 ![](images/5_1_2.png)
 
 ---
 
 ### 補足事項
 
-- テンプレートの種類および内容をカスタマイズすることはできません。<br>(関連情報として [こちら]((FAQ#rbpad%E3%81%AE%E4%BB%95%E6%A7%98%E3%81%AA%E3%81%A9)) もご参照ください)  
-- テンプレート機能は雛型となるプログラムを読込むだけなので、<br>実際に Gosu, DXRuby, Nyleのプログラムとして実行させるには、別途それぞれのライブラリのインストールが必要です。  
+- テンプレートの種類および内容をカスタマイズすることはできません。<br>(関連情報として [こちら](FAQ#rbpad%E3%81%AE%E4%BB%95%E6%A7%98%E3%81%AA%E3%81%A9) もご参照ください)  
+- テンプレート機能は雛型となるプログラムファイルを読込むだけですので、<br>実際に Gosu, DXRuby, Nyleのプログラムとして実行させるには、<br>別途それぞれのライブラリのインストールが必要です。<br>(詳細については、各ライブラリに関するドキュメントをご参照ください)  
 - 各ライブラリのテンプレートの内容は、下記のように記述されています。
 
-~~~ruby
-[Gosu]
+###### [Gosu]
 
+~~~ruby
 require 'gosu'
 
 class Screen < Gosu::Window
@@ -53,9 +52,9 @@ screen = Screen.new
 screen.show
 ~~~
 
-~~~ruby
-[DXRuby]
+###### [DXRuby]
 
+~~~ruby
 require 'dxruby'
 
 Window.caption = 'DXRuby Application'
@@ -70,10 +69,9 @@ Window.loop do
 end
 ~~~
 
+######[DXRuby (クラス)]
 
 ~~~ruby
-[DXRuby (クラス)]
-
 require 'dxruby'
 
 class Screen
@@ -97,9 +95,9 @@ screen = Screen.new
 screen.draw
 ~~~
 
-~~~ruby
 [Nyle]
 
+~~~ruby
 require 'nyle'
 
 screen = Nyle.create_screen(640, 480, {bgcolor: :BLACK})
@@ -117,9 +115,9 @@ end
 screen.start
 ~~~
 
-~~~ruby
 [Nyle (クラス)]
 
+~~~ruby
 require 'nyle'
 
 class Screen < Nyle::Screen
